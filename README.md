@@ -23,7 +23,6 @@ and user-friendly assessment platform with real-time feedback and score evaluati
 
 ## Project Structure
 quiz-game-python/
-│
 ├── main.py
 ├── topic.txt
 ├── questions.txt
