@@ -1,0 +1,83 @@
+[Digital Logic Design]
+Which of the following is considered a 'universal' logic gate?,AND,OR,NAND,XOR,2
+According to De Morgan's Law, NOT (A AND B) is equivalent to...?,(NOT A) OR (NOT B),(NOT A) AND (NOT B),A OR B,A AND (NOT B),0
+What digital circuit is used to store a single bit of data?,Multiplexer,Decoder,Flip-Flop,Full Adder,2
+What is the decimal (base-10) equivalent of the binary number 1101?,11,12,13,15,2
+A circuit whose output depends only on the current inputs is called...?,Sequential circuit,Combinational circuit,Latch circuit,State machine,1
+How many select lines are required for a 16-to-1 Multiplexer (MUX)?,2,4,8,16,1
+Which flip-flop is used to toggle its output on every clock pulse when its input is high?,SR Flip-Flop,D Flip-Flop,T Flip-Flop,JK Flip-Flop,2
+What is the 2's complement of the binary number 1010?,0110,0101,1110,1011,0
+A K-map (Karnaugh map) is used for...?,Finding a circuit's output,Simplifying Boolean expressions,Designing counters,Storing data,1
+A Mealy machine's output depends on...?,Current state only,Current inputs only,Current state and current inputs,Previous state and current inputs,2
+
+[Electronic Circuits]
+What is the primary function of a diode?,Amplify a signal,Store charge,Allow current in one direction,Resist current flow,2
+BJT stands for...?,Binary Junction Transistor,Bipolar Junction Transistor,Bi-directional Junction Transistor,Base Junction Transformer,1
+In which region must a BJT be biased to operate as an amplifier?,Cut-off,Saturation,Active,Breakdown,2
+An ideal operational amplifier (Op-Amp) has...?,Infinite input impedance,Zero input impedance,Infinite output impedance,Zero bandwidth,0
+Which circuit converts AC voltage to DC voltage?,Oscillator,Rectifier,Amplifier,Filter,1
+A Zener diode is primarily used for...?,Voltage regulation,Amplification,Rectification,Oscillation,0
+A common-emitter (CE) amplifier provides...?,High voltage gain and high current gain,Low voltage gain and high current gain,High voltage gain and low current gain,Low voltage gain and low current gain,0
+What is the gain of an ideal op-amp in an inverting configuration?, -Rf / Rin, 1 + (Rf / Rin), -Rin / Rf, Rf / Rin,0
+A Hartley oscillator is a type of...?,Crystal oscillator,RC oscillator,Relaxation oscillator,LC oscillator,3
+The process of adding impurities to a pure semiconductor is called...?,Doping,Annealing,Diffusion,Ionization,0
+
+[Signals & Systems]
+An LTI system is one that is...,Linear and Time-Invariant,Logarithmic and Time-Invariant,Linear and Time-Variant,Loaded and Time-Independent,0
+What tool analyzes the frequency components of a continuous-time signal?,Laplace Transform,Z-Transform,Fourier Transform,Discrete-Time Fourier Transform,2
+A system is causal if its output at any time depends only on...?,Future inputs,Past and present inputs,Present and future inputs,Only past inputs,1
+The output y(t) of an LTI system is the ... of the input x(t) and the impulse response h(t).,Correlation,Multiplication,Convolution,Division,2
+The Fourier Transform of a unit impulse function delta(t) is...?,0,1,delta(w),j*w,1
+The Region of Convergence (ROC) of the Z-Transform for a causal, stable system must...?,Include the unit circle,Be outside the unit circle,Be inside the unit circle,Be the entire z-plane,0
+A signal x(t) is even if...?,x(t) = x(-t),x(t) = -x(-t),x(t) = x(t+T),x(t) = 0,0
+The Z-transform is used to analyze...?,Continuous-time signals,Discrete-time signals,Both continuous and discrete signals,Analog signals only,1
+What does 'aliasing' mean in signal processing?,Signal amplitude increases,Signal is lost,High frequencies 'fold' into low frequencies,Signal becomes noise-free,2
+The property of a system to return to its equilibrium state is called...?,Linearity,Causality,Memory,Stability,3
+
+[Communication Systems]
+What is the process of varying a high-frequency carrier wave with a message signal?,Modulation,Detection,Multiplexing,Sampling,0
+QPSK (Quadrature Phase-Shift Keying) is a type of...?,Analog modulation,Digital modulation,Pulse modulation,Frequency modulation,1
+The Nyquist theorem states a signal must be sampled at a rate...?,Equal to the signal frequency,Less than the signal frequency,At least twice the highest signal frequency,At least half the highest signal frequency,2
+Which noise is present in all electronic components due to random electron motion?,Shot noise,Flicker noise,Thermal noise,Interference,2
+Which analog modulation is most resistant to noise?,Amplitude Modulation (AM),Frequency Modulation (FM),Phase Modulation (PM),Double Sideband (DSB),1
+Combining multiple signals into a single channel is called...?,Modulating,Demultiplexing,Quantizing,Multiplexing,3
+PCM (Pulse Code Modulation) involves which three steps?,Sampling Quantizing Encoding,Modulating Demodulating Filtering,Multiplexing Compressing Sending,Sampling Filtering Decoding,0
+The Shannon-Hartley theorem defines the channel...?,Noise level,Bandwidth,Capacity,Signal power,2
+Which of these is a digital modulation technique?,AM,FM,BPSK,PM,2
+An antenna converts...?,Electrical signals to light,Sound to electrical signals,Electrical signals to electromagnetic waves,EM waves to sound,2
+
+[VLSI Design]
+CMOS technology in VLSI uses which two types of transistors?,BJT and JFET,NMOS and PMOS,MOSFET and BJT,JFET and MOSFET,1
+Which of the following is a Hardware Description Language (HDL) used in VLSI?,C++,Python,Java,Verilog,3
+What is the process of converting an HDL description into a netlist of logic gates?,Simulation,Synthesis,Verification,Floorplanning,1
+What is the main advantage of CMOS logic over NMOS or PMOS logic?,Higher speed,Smaller size,Lower static power consumption,Higher gain,2
+In a CMOS inverter, when the input is HIGH (1), which transistor is ON?,PMOS,NMOS,Both,Neither,1
+What does 'ASIC' stand for in VLSI?,Application-Specific Integrated Circuit,Advanced Standard IC,Analog System IC,Application-Standard Integrated Computer,0
+The minimum time a data input must be stable before the clock edge is called...?,Hold time,Setup time,Propagation delay,Clock skew,1
+Which type of power is consumed by a CMOS gate only when it is switching?,Static power,Dynamic power,Leakage power,Short-circuit power,1
+What is the purpose of 'Clock Tree Synthesis' (CTS) in the design flow?,To create the clock signal,To distribute the clock with minimum skew,To synthesize logic gates,To verify timing,1
+An FPGA (Field-Programmable Gate Array) consists of a matrix of...?,Logic gates,Microprocessors,Configurable Logic Blocks (CLBs),Analog-to-Digital Converters,2
+
+[General Knowledge]
+What is the capital city of Australia?,Sydney,Melbourne,Canberra,Perth,2
+Which planet is known as the Red Planet?,Earth,Venus,Mars,Jupiter,2
+Who wrote the play Romeo and Juliet?,Charles Dickens,William Shakespeare,Jane Austen,Mark Twain,1
+What is the chemical symbol for gold?,Ag,Au,Pt,Fe,1
+In computing, what does ‘CPU’ stand for?,Central Processing Unit,Central Performance Utility,Computer Power Unit,Control Processing User,0
+Which gas do plants absorb during photosynthesis?,Oxygen,Carbon Dioxide,Nitrogen,Helium,1
+Who painted the Mona Lisa?,Vincent van Gogh,Pablo Picasso,Leonardo da Vinci,Michelangelo,2
+Which continent is the Sahara Desert located on?,Asia,South America,Africa,Australia,2
+What is the largest mammal in the world?,Elephant,Blue Whale,Great White Shark,Giraffe,1
+Which instrument measures atmospheric pressure?,Thermometer,Barometer,Hygrometer,Anemometer,1
+
+[Science and Technology]
+What is the main gas found in Earth's atmosphere?,Oxygen,Nitrogen,Carbon Dioxide,Hydrogen,1
+Who is known as the father of the computer?,Alan Turing,Charles Babbage,Thomas Edison,Bill Gates,1
+What part of the cell contains genetic material?,Cytoplasm,Cell Membrane,Nucleus,Ribosome,2
+What is the SI unit of electric current?,Volt,Ampere,Ohm,Watt,1
+Which planet has the most moons?,Earth,Mars,Jupiter,Saturn,3
+What does ‘HTTP’ stand for in website addresses?,HyperText Transfer Protocol,Hyperlink Text Transmission Process,High Tech Transfer Program,Host Text Transfer Path,0
+Who developed the theory of relativity?,Isaac Newton,Albert Einstein,Galileo Galilei,Niels Bohr,1
+What type of energy is stored in a stretched spring?,Kinetic Energy,Chemical Energy,Elastic Potential Energy,Thermal Energy,2
+What is the process of water changing from liquid to gas called?,Condensation,Evaporation,Precipitation,Sublimation,1
+What is the most abundant element in the universe?,Oxygen,Hydrogen,Helium,Carbon,1
