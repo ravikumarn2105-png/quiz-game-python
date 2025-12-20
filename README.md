@@ -26,11 +26,8 @@ quiz-game-python/
 
 
 ├── main.py
-
 ├── topic.txt
-
 ├── questions.txt
-
 └── README.md
 
 ## How to Run the Application
